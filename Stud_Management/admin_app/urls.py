@@ -20,7 +20,7 @@ from . import views
 
 urlpatterns = [
     path('admin/', admin.site.urls),
-    path('teachers',views.teacher,name="teachers"),
+    path('',views.teacher,name="teachers"),
     path('subject',views.subject,name="subject"),
     path('students',views.students,name="students"),
     path('profile',views.profile,name="profile"),
